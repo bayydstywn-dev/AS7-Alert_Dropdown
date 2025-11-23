@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Project 7 - Alert &amp; Dropdown</string>
+    <string-array name="opsi_spinner">
+        <item>Rumah</item>
+        <item>Pribadi</item>
+        <item>Kantor</item>
+    </string-array>
+</resources>
